@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 256 256">
+<defs>
+<linearGradient id="red" x2="0" y2="1"><stop offset="0.00" stop-color="#ff7552"/><stop offset="0.50" stop-color="#ea3925"/><stop offset="1.00" stop-color="#98183b"/></linearGradient>
+<linearGradient id="horn" x2="0" y2="1"><stop offset="0.00" stop-color="#fffde7"/><stop offset="0.50" stop-color="#ffdc7c"/><stop offset="1.00" stop-color="#f9883f"/></linearGradient>
+<linearGradient id="teal" x2="0" y2="1"><stop offset="0.00" stop-color="#71fff1"/><stop offset="0.50" stop-color="#47cdf8"/><stop offset="1.00" stop-color="#287ede"/></linearGradient>
+<g id="flame"><path fill="url(#teal)" d="M30 4Q45 21 29 44Q46 40 48 30Q65 78 28 88Q-8 76 9 44L13 57Q42 35 30 4Z"/><path fill="#fffce1" d="M26 84Q10 80 17 61L20 67L36 51Q45 74 26 84Z"/></g>
+<g id="thread" stroke="#ffd982" stroke-width="2"><path fill="#d32a41" d="M-5 9Q-14 26 -18 57L-6 52L-4 58L9 54L14 56L9 10Z"/><circle r="10" fill="#ec643a"/><path fill="none" d="M-8 14L10 15M-3 20L-9 49M4 20L6 46"/></g><radialGradient id="halo"><stop stop-color="#ffda68" stop-opacity=".85"/><stop offset="1" stop-color="#ff9042" stop-opacity="0"/></radialGradient><path id="glint" fill="#ffef9f" d="M0 -10Q1 -1 7 0Q1 1 0 10Q-1 1 -7 0Q-1 -1 0 -10Z"/></defs>
+<g stroke-linecap="round" stroke-linejoin="round">
+<use xlink:href="#flame" transform="translate(6 64) scale(.8)"/>
+<use xlink:href="#flame" transform="translate(205 5) scale(.72)"/>
+<use xlink:href="#flame" transform="translate(12 138) scale(.51)"/>
+<path fill="none" stroke="#ee4634" stroke-width="9" d="M151 114C199 161 186 45 235 96Q245 125 181 121Q245 125 231 167Q213 191 186 132L190 205M173 116Q199 161 162 188"/>
+<path fill="none" stroke="#ffc46a" stroke-width="2.4" d="M151 114C199 161 186 45 235 96Q245 125 181 121Q245 125 231 167Q213 191 186 132L190 205M173 116Q199 161 162 188"/>
+<use xlink:href="#thread" transform="translate(162 183) scale(.85) rotate(23)"/>
+<use xlink:href="#thread" transform="translate(191 187) rotate(-17)"/>
+<g stroke="#ffca66" stroke-width="3">
+<path fill="url(#horn)" d="M86 66Q49 59 51 9L86 46L106 62Z"/>
+<path fill="url(#red)" d="M99 48Q178 24 193 102Q199 171 105 205L86 215Q61 220 49 186L50 158Q33 129 47 103Q44 63 99 48Z"/>
+<path fill="#851437" stroke="none" d="M119 49Q191 59 166 121Q179 150 87 209Q155 185 178 148Q225 67 119 49Z"/>
+<path fill="url(#horn)" d="M137 74Q170 49 176 9Q196 43 171 72Q155 87 137 74Z"/>
+<path fill="#db753e" stroke="none" d="M148 74Q182 61 179 28Q185 67 166 74Z"/>
+<path fill="#301f39" d="M73 135L45 112L63 121L71 105L57 85Q79 87 83 108ZM83 131L96 95L155 85L118 103Q145 106 164 83Q150 134 83 131Z"/>
+<path fill="#fff3a7" stroke="none" d="M91 125L132 111Q124 129 91 125M60 111Q50 119 70 127L68 120Z"/>
+<path fill="none" d="M161 79Q134 70 113 83L94 76L79 83L62 76M76 67L96 57L114 66M104 141Q130 138 150 124L116 147M149 136L121 154"/>
+<path fill="#361933" d="M53 160Q95 178 134 150Q104 192 76 189Q53 188 53 160Z"/>
+<path fill="#fff5c3" d="M65 165L76 182L78 169ZM104 165L91 184L96 166ZM113 161L120 146L122 158ZM58 161L49 147L53 164Z"/>
+<path fill="#a71e2e" d="M84 114L60 148L73 154L100 146"/>
+<path fill="none" d="M66 195L79 199L94 193M183 97L176 129L172 108"/>
+</g>
+<path fill="#481935" d="M74 151Q84 140 92 146M72 149Q69 140 64 144"/>
+<circle cx="181" cy="122" r="13" fill="#ffcb56"/><circle cx="181" cy="122" r="6" fill="#e84f35"/>
+<use xlink:href="#glint" x="125" y="34"/><use xlink:href="#glint" x="33" y="204"/><use xlink:href="#glint" x="198" y="79"/>
+</g></svg>

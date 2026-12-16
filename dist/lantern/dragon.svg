@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="name">
+<title id="name">River dragon</title>
+<defs>
+ <linearGradient id="jade" x1=".2" x2=".8" y1="0" y2="1"><stop stop-color="#bff7ca"/><stop offset=".35" stop-color="#52cbb5"/><stop offset=".75" stop-color="#268887"/><stop offset="1" stop-color="#19556b"/></linearGradient>
+ <linearGradient id="ivory" x2=".2" y2="1"><stop stop-color="#fff5bf"/><stop offset=".5" stop-color="#f8d990"/><stop offset="1" stop-color="#c88a59"/></linearGradient>
+ <linearGradient id="horn" x2="0" y2="1"><stop stop-color="#fff5ae"/><stop offset=".55" stop-color="#ffc564"/><stop offset="1" stop-color="#b87346"/></linearGradient>
+ <linearGradient id="mane" x2="0" y2="1"><stop stop-color="#c3ffdc"/><stop offset=".3" stop-color="#67e6c6"/><stop offset=".7" stop-color="#299caa"/><stop offset="1" stop-color="#286084"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#bfefe0" stop-opacity=".5"/><stop offset="1" stop-color="#51b6da" stop-opacity="0"/></radialGradient>
+ <linearGradient id="orb" x2=".8" y2="1"><stop stop-color="#fffbd0"/><stop offset=".5" stop-color="#b0ffef"/><stop offset="1" stop-color="#48aece"/></linearGradient>
+</defs>
+<g stroke-linecap="round" stroke-linejoin="round">
+ <ellipse cx="153" cy="237" rx="74" ry="6" fill="#141b36" opacity=".37"/>
+ <!-- Fins and long tapered tail, lifting behind the head. -->
+ <g stroke="#203950" stroke-width="3">
+  <path fill="url(#mane)" d="M206 106Q204 83 224 66L216 88Q238 77 248 49Q255 84 235 99L247 93Q238 116 214 121Z"/>
+  <path fill="url(#jade)" d="M131 164C155 149 179 158 192 147C209 133 200 118 211 102Q223 95 234 88Q220 104 221 116C216 139 228 157 204 173C187 184 169 178 165 193Z"/>
+  <path fill="#144f66" d="M153 169Q173 155 195 157Q222 143 215 118Q228 157 199 170L177 175Z" stroke="none"/>
+  <path fill="url(#mane)" d="M171 159L182 147L180 154L199 140L196 149Q211 141 212 129Q215 159 181 166ZM206 121Q196 117 198 103Q207 115 214 107Z"/>
+  <path fill="url(#ivory)" stroke-width="2.2" d="M139 176Q166 172 188 176C227 171 223 134 222 122C227 152 232 178 195 189Q172 199 149 188Z"/>
+ </g>
+ <!-- Coil and its pale, ridged belly. -->
+ <path stroke="#20394e" stroke-width="4" fill="url(#jade)" d="M77 110C63 137 72 157 102 172C132 187 168 174 180 190C193 207 163 222 127 216C95 212 88 196 94 185C78 188 78 207 96 223C125 247 195 238 208 208C225 169 194 147 155 147C125 147 112 139 111 112Z"/>
+ <path stroke="#34616b" stroke-width="2" fill="url(#ivory)" d="M75 125Q78 153 111 162C137 170 173 158 187 179C197 194 193 208 179 217C193 198 181 182 163 182C132 181 112 184 90 169Q67 152 75 125Z"/>
+ <path stroke="#3d777a" stroke-width="1.6" fill="none" d="M74 139Q80 136 84 138M76 147Q81 143 89 144M81 157Q87 149 95 150M89 165Q97 157 104 155M100 170Q104 163 113 161M113 175L122 164M127 178L134 166M144 178L149 166M159 179L163 168M173 182L177 173M181 188L187 181M184 196L191 190"/>
+ <path fill="none" stroke="#92ecd1" stroke-width="2.6" d="M100 148Q112 157 129 157M115 226Q147 240 173 229M218 127L220 112"/>
+ <g fill="#4aab9e" stroke="#285b69" stroke-width="1.7">
+  <path d="M118 144Q123 151 130 146Q136 154 143 148Q151 153 157 149M143 155Q150 160 157 154Q165 160 171 154" fill="none"/>
+  <path d="M133 217Q137 226 146 222Q152 229 161 222M168 225Q172 229 180 222Q188 224 192 215" fill="none"/>
+ </g>
+ <path stroke="#20394e" stroke-width="3" fill="url(#mane)" d="M112 149Q125 151 140 133L137 147L159 134L154 148L177 140L169 153L188 148Q173 165 142 154Z"/>
+ <!-- Two light foreclaws. -->
+ <path stroke="#243c50" stroke-width="3" fill="url(#jade)" d="M112 134Q127 130 136 143L149 143L160 133L158 144L169 137L163 149L173 145Q163 160 148 157L133 156L119 147Z"/>
+ <path fill="url(#horn)" stroke="#273c4d" stroke-width="2" d="M157 144L164 132L163 143ZM164 148L174 137L170 148ZM167 154L179 148L174 156Z"/>
+ <path stroke="#273c4d" stroke-width="3" fill="url(#jade)" d="M95 143Q95 161 85 168Q72 169 62 159L52 164L44 160L49 154L40 153L45 147L38 145Q46 140 52 143L66 147L76 153L79 139Z"/>
+ <path fill="url(#horn)" stroke="#273c4d" stroke-width="2" d="M48 143Q38 133 33 141L42 146ZM44 150Q32 141 29 150L40 154ZM46 160Q35 152 31 160L42 164Z"/>
+ <!-- Antlers. -->
+ <g fill="url(#horn)" stroke="#403647" stroke-width="3">
+  <path d="M83 69C79 51 84 43 90 34L88 18L91 12L96 30L101 23L108 9L111 11L107 29L98 41L105 38L116 30L115 37L103 47L95 49Q89 57 94 67Z"/>
+  <path d="M102 68Q113 58 125 46L127 34L126 22L131 25L134 37L140 33L151 17L154 18L148 33L139 41L154 38L165 29L167 32L158 44L141 49L133 50Q126 65 112 73Z"/>
+ </g>
+ <!-- Crest and whiskered head. -->
+ <path stroke="#20394e" stroke-width="3.7" fill="url(#mane)" d="M77 87Q75 65 93 47L89 62Q105 57 113 44L113 59Q125 57 145 47Q140 61 128 67Q146 65 160 56Q154 74 136 80Q153 83 166 75Q157 91 142 94L157 96Q146 108 129 108L141 115Q131 123 119 121L123 133Q108 132 101 122L99 133L85 117Z"/>
+ <path stroke="#8be7bf" stroke-width="2" fill="none" d="M111 73Q128 68 138 59M120 85Q144 82 153 69M122 95Q140 97 151 88M112 111Q124 117 134 112"/>
+ <path fill="url(#jade)" stroke="#223b4c" stroke-width="3.8" d="M104 60L113 63L107 70Q121 63 130 65Q125 79 114 83Q121 94 112 103L116 109L103 110Q91 127 73 127L61 136L47 135L32 130L23 120L25 109L16 103L21 91L41 88L54 75L68 62Q82 53 99 60Z"/>
+ <path stroke="#315361" stroke-width="2.5" fill="#8fe0aa" d="M104 75Q121 65 127 67Q123 78 107 84L103 82Z"/>
+ <path fill="#1e7484" d="M57 92L68 82L95 72L102 78L88 87L78 91L88 90L82 99L70 103ZM98 90Q105 86 110 86Q104 99 91 102L97 96L85 99Z"/>
+ <path fill="#f3edd2" stroke="#284951" stroke-width="2.5" d="M39 113Q65 115 83 98Q83 119 66 125L74 125Q62 144 47 141L49 135Q33 135 24 126L18 112Q28 109 39 113Z"/>
+ <path fill="#853f43" stroke="#293b49" stroke-width="2.7" d="M24 111Q44 119 69 102Q58 119 49 125Q35 127 24 119Z"/>
+ <path fill="#fff5ce" d="M33 115L40 116L37 123ZM52 112L58 109L54 117Z"/>
+ <path fill="#a5efc2" stroke="#234852" stroke-width="2.8" d="M17 96Q18 89 35 89L44 92Q46 101 33 107L24 114L15 108L13 101Z"/>
+ <path fill="#224457" d="M17 98Q19 94 24 96L23 101L18 102ZM29 96Q32 91 36 94L33 99Z"/>
+ <path stroke="#263949" stroke-width="2.5" fill="#ffda71" d="M53 88L76 79Q72 94 60 97Q53 96 53 88Z"/>
+ <path fill="#26394a" d="M60 86L65 84L64 94L61 95Z"/>
+ <circle cx="61" cy="87" r="2" fill="#fffadf"/>
+ <path fill="url(#ivory)" stroke="#2b4853" stroke-width="2.7" d="M48 81Q58 66 79 62L90 63L83 67L91 66Q86 75 73 78L54 88Z"/>
+ <path fill="url(#mane)" stroke="#2c4c58" stroke-width="2.4" d="M73 109L94 99L88 109L101 104L94 117Q86 127 73 134L76 125L64 134Q70 123 73 109Z"/>
+ <g fill="none" stroke="#f8ce81" stroke-width="2.5">
+  <path d="M31 106C17 124 1 124 5 140C8 151 21 146 21 140C21 136 17 136 15 139"/>
+  <path d="M34 108C39 119 24 125 26 137C30 152 52 151 53 164Q54 171 47 172"/>
+ </g>
+ <!-- River pearl and glints. -->
+ <circle cx="33" cy="179" r="24" fill="url(#glow)"/>
+ <circle cx="33" cy="178" r="8" fill="url(#orb)" stroke="#266f81" stroke-width="1.5"/>
+ <circle cx="31" cy="175" r="2.4" fill="#ffffe1"/>
+ <g fill="#ffec9c"><path d="M215 66Q216 72 221 73Q216 73 215 80Q214 74 210 73Q214 72 215 66ZM10 73Q11 78 15 79Q11 80 10 84Q10 80 6 79Q10 78 10 73ZM69 185Q69 190 73 191Q69 192 69 197Q68 192 64 191Q68 190 69 185Z"/></g>
+</g></svg>

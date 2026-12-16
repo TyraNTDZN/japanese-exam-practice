@@ -1,0 +1,58 @@
+#quickReview {
+  width:min(94vw,640px);
+  max-height:93dvh;
+  padding:0;
+  overscroll-behavior:contain;
+}
+#quickReview .qr-head {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:10px clamp(16px,4vw,27px);
+  border-bottom:1px solid var(--line);
+  background:#fffefa;
+  position:sticky;
+  top:0;
+  z-index:2;
+}
+#quickReview .qr-head strong {font:600 23px Georgia,serif}
+#quickReview .qr-main {padding:clamp(16px,4vw,27px)}
+#quickReview h2 {margin:0 0 18px;font-size:clamp(21px,3vw,26px);font-weight:620;line-height:1.45}
+#quickReview h2:focus {outline:0}
+#quickReview label {display:block}
+#quickReview small {display:block;margin:7px 0}
+#quickReview small:empty {display:none}
+#quickReview fieldset {border:0;padding:0;margin:20px 0 12px;min-width:0}
+#quickReview legend {font-size:14px;color:var(--grey);font-weight:550;padding:0}
+#quickReview .qr-sizes {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin-top:5px}
+#quickReview .qr-sizes label {position:relative;min-width:0}
+#quickReview .qr-sizes input {position:absolute;width:100%;height:100%;inset:0;opacity:0;margin:0;cursor:pointer}
+#quickReview .qr-sizes span {display:grid;place-items:center;min-height:46px;color:var(--ink);font-size:16px;border:1px solid var(--line);border-radius:11px}
+#quickReview .qr-sizes input:focus-visible+span {outline:3px solid #ed974f;outline-offset:2px}
+#quickReview .qr-sizes input:checked+span {background:#dcece3;border-color:var(--jade);font-weight:700}
+#quickReview .qr-note {margin:18px 0;padding:13px 15px;border-radius:12px;background:#f2f5ee}
+#quickReview .qr-top {display:flex;justify-content:space-between;align-items:center;color:var(--jade)}
+#quickReview .qr-top small {margin:0}
+#quickReview progress {width:100%;height:10px;display:block;margin:8px 0 18px}
+#quickReview .qr-options {display:grid;gap:9px}
+#quickReview .qr-options button {display:flex;align-items:center;gap:12px;text-align:left;white-space:pre-line;font-size:17px;min-height:50px}
+#quickReview .qr-options kbd {font:500 14px system-ui;min-width:25px;line-height:24px;text-align:center;border-radius:6px;color:var(--grey);background:#f2f5ee}
+#quickReview .qr-options button:disabled {opacity:1}
+#quickReview .qr-right {border-color:var(--jade);background:#d9eedf}
+#quickReview .qr-wrong {border-color:#be4939;background:#fff0eb}
+#quickReview .qr-feedback {margin:14px 0;background:#edf6ef;padding:14px 16px;border-radius:12px}
+#quickReview .qr-miss {background:#fff1e7}
+#quickReview .qr-feedback p,#quickReview .qr-row p {margin:6px 0}
+#quickReview .qr-feedback details {margin-top:8px}
+#quickReview .qr-feedback summary {font-size:15px}
+#quickReview .qr-row {margin-top:12px;border-top:1px solid var(--line);padding-top:12px;white-space:pre-line}
+#quickReview .qr-row button {margin-top:8px}
+#quickReview .qr-exit {display:flex;align-items:center;flex-wrap:wrap;justify-content:flex-end;gap:8px;margin-top:10px}
+#quickReview .qr-exit button {font-size:14px;padding:7px 10px}
+#quickReview .qr-exit button:only-child {border-color:transparent;color:var(--grey)}
+@media(max-width:480px){
+  #quickReview .qr-top {font-size:15px}
+  #quickReview .qr-options button {font-size:16px;padding:10px}
+  #quickReview .qr-main > .primary {width:100%}
+  #quickReview select {min-width:0}
+}

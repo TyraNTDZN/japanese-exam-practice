@@ -1,0 +1,185 @@
+/* Study areas share the original paper and ink palette. */
+html {scroll-padding-top:18px}
+header .wrap {padding-block:12px}
+.brand {font-size:clamp(21px,2.1vw,26px)}
+#sections {gap:4px;padding:4px;background:#eff1eb;border-radius:13px}
+#sections a {
+  font-size:15px;
+  padding:9px 18px;
+  font-weight:600;
+  color:var(--grey);
+  text-decoration:none;
+  border-radius:10px;
+}
+#sections a[aria-current=page] {
+  background:white;
+  color:var(--jade);
+  box-shadow:0 1px 5px #1f3a3420;
+}
+#sections a:hover {color:#093e32;background:#ffffffa8}
+.area {margin:24px 0 42px}
+#drills {margin-top:0}
+.courseLayout {display:grid;grid-template-columns:264px minmax(0,1fr);gap:30px}
+#chapters {align-self:start;padding:5px 0}
+.pathTop {display:flex;align-items:center;justify-content:space-between}
+.pathTop strong {font:600 21px Georgia,serif}
+#courseMeter {width:100%;margin:12px 0 5px;height:9px;display:block}
+#contents {display:flex;flex-direction:column;align-items:stretch;gap:3px}
+#contents small {font-size:11px;text-transform:uppercase;letter-spacing:1.55px;font-weight:700;margin:17px 0 5px 8px}
+#contents button {
+  display:flex;
+  align-items:center;
+  gap:10px;
+  text-align:left;
+  font-size:15px;
+  background:transparent;
+  border:none;
+  padding:8px;
+  line-height:1.3;
+}
+#contents button[aria-current=step] {background:#dcece3;font-weight:650}
+#contents button:hover {background:#e5eee7}
+.chapterNum {
+  background:white;
+  border:1px solid #d5dcd3;
+  color:var(--grey);
+  font-size:13px;
+  display:grid;
+  place-items:center;
+  flex:0 0 28px;
+  height:28px;
+  border-radius:50%;
+  font-variant-numeric:tabular-nums;
+}
+#contents .started .chapterNum {border-color:var(--jade);color:var(--jade)}
+#contents .finished .chapterNum,#contents button[aria-current=step] .chapterNum {background:var(--jade);color:white;border-color:var(--jade)}
+#compactChapter {display:none}
+#courseBody {min-width:0}
+.courseBanner,.gameBanner{padding:25px 28px;margin:0}
+.courseBanner h1,.gameBanner h1 {max-width:64%;font-size:clamp(34px,3.8vw,48px);margin:7px 0;letter-spacing:-1.2px;text-wrap:balance}
+.courseBanner p,.gameBanner p {margin:6px 0 0;max-width:57%;line-height:1.5}
+.courseBanner .scene {left:52%}
+.stepTools {margin:18px 0 14px;justify-content:space-between}
+#topicLabel {flex:1;display:flex;gap:12px;align-items:center}
+#chooseStep {max-width:400px;margin:0}
+#unitProgress {font-size:14px;color:var(--grey);white-space:nowrap;font-variant-numeric:tabular-nums}
+#learnCard {padding:clamp(20px,3vw,34px);line-height:1.65}
+#learnCard:focus {outline:0}
+#learnCard .eyebrow,#courseReport small {font-size:12px;text-transform:uppercase;letter-spacing:1.7px;font-weight:700;color:var(--jade)}
+#learnCard h2 {font-size:clamp(24px,2.4vw,30px);letter-spacing:-.4px;margin:8px 0 12px;line-height:1.35;font-weight:620}
+#learnCard .testPrompt {font-size:clamp(21px,2vw,26px);font-weight:550;line-height:1.5}
+#learnCard .teaching {margin:0 0 20px;font-size:17px;max-width:66ch}
+.example,.learnFeedback,.lessonHint {padding:16px 21px;border-radius:12px;background:#f2f5ee;margin:15px 0}
+.example {background:#f9f5eb;border-left:4px solid #eb9567}
+.example strong {font-weight:550;font-size:clamp(22px,2.3vw,29px);line-height:1.45;display:block;margin-top:3px}
+.example nav,.checkHeading {justify-content:space-between}
+.example button,.checkHeading button {font-size:14px;padding:5px 10px;min-height:36px;background:transparent}
+.example p {margin:4px 0 0}
+.voiceStatus:empty {display:none}
+.lessonActions {margin-top:20px}
+#courseResources {margin:10px 0 4px;gap:4px}
+#courseResources button {background:none;border-color:transparent;padding:8px 12px;font-size:14px;color:var(--jade)}
+#courseResources button:hover {background:#e2ebe4}
+#courseSave {font-size:13px;display:block;margin-left:12px}
+.taskNote {color:var(--grey);margin-bottom:6px}
+#learnCard textarea {width:100%;resize:vertical;font-size:17px;background:#fcfcfa}
+.learnChoices {display:grid;gap:10px;margin-top:18px}
+.learnChoices button {font-size:17px;min-height:50px;text-align:left;white-space:pre-line}
+.learnChoices button:hover:enabled {border-color:var(--jade);background:#eff7ee}
+.learnChoices .isRight {border-color:var(--jade);background:#d9eedf;opacity:1}
+.learnChoices .isWrong {border-color:#be4939;background:#fff0eb;opacity:1}
+.learnFeedback {background:#edf6ef;margin-bottom:0}
+.learnFeedback.retry {background:#fff1e7}
+.learnFeedback p {margin:7px 0 14px}
+.learnFeedback .learnKey {font-size:20px;line-height:1.45}
+.lessonHint {white-space:pre-line}
+#courseReport {padding:18px;border-radius:12px;display:grid;gap:8px;justify-items:start;background:#e9f4ed}
+#courseReport strong {font-size:21px}
+.reviewPriority {background:#fffefa;border-radius:10px;padding:14px;width:100%;margin-block:4px}
+.reviewPriority p {margin:5px 0 12px}
+.chapterResults {display:grid;gap:6px;margin:26px 0 15px}
+.chapterResults button {display:flex;align-items:center;justify-content:space-between;gap:10px;text-align:left;padding-block:10px}
+.chapterResults strong {white-space:nowrap;color:var(--jade)}
+.chapterResults .revise {color:#963d19}
+#learnCard h2,#learnCard p {white-space:pre-line;overflow-wrap:anywhere}
+#topicLabel {min-width:0}
+.gameList {margin-top:20px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.gameList article {overflow:hidden;display:flex;flex-direction:column}
+.gameText {padding:22px;display:flex;align-items:flex-start;flex-direction:column;flex:1}
+.gameText h2 {font:500 30px Georgia,serif;margin:8px 0}
+.gameText p {margin:4px 0 22px}
+.gameText button {margin-top:auto}
+.art {position:relative;height:155px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.ascent {background:radial-gradient(circle at 23% 43%,#ffe4a0 0 10%,transparent 10.4%),linear-gradient(#70b9bf,#fff2ce)}
+.ascent:before,.ascent:after {content:"";position:absolute;inset:0}
+.ascent:before {background:linear-gradient(white 50%,#427375 50%);clip-path:polygon(5% 100%,46% 31%,56% 31%,94% 100%)}
+.ascent:after {background:#285553;clip-path:polygon(0 61%,24% 85%,38% 81%,56% 90%,79% 64%,89% 72%,100% 58%,100% 100%,0 100%)}
+.flag {position:absolute;width:4px;height:34px;background:#19483d;top:10%;left:51%}
+.flag:after {content:"";position:absolute;left:4px;width:29px;height:18px;background:#de5038}
+.race {background:repeating-linear-gradient(145deg,#ffe4c6 0 24px,#ffedd9 24px 28px)}
+.dial {position:relative;width:90px;height:90px;border:7px solid #bb4f35;border-radius:50%;background:#fffcf2;transform:rotate(12deg)}
+.dial:before,.dial:after {content:"";position:absolute;background:#bb4f35;border-radius:3px}
+.dial:before {height:29px;width:6px;left:35px;top:11px;transform-origin:bottom;transform:rotate(30deg)}
+.dial:after {width:28px;height:9px;top:-19px;left:24px}
+.writing {gap:9px;background:#d3e6e1}
+.writing span {font:56px serif;display:grid;place-items:center;width:86px;height:86px;background:#fffef6;border:1px solid #a6c4bb;border-radius:10px;transform:rotate(-6deg)}
+.writing span+span {transform:rotate(5deg)}
+@media(max-width:980px){
+  #sections a {padding-inline:13px}
+  .courseLayout {grid-template-columns:225px minmax(0,1fr);gap:20px}
+  .courseBanner p {max-width:64%}
+  #topicLabel {display:block}
+  #chooseStep {margin-top:4px}
+  .stepTools {align-items:end}
+  #unitProgress {padding-bottom:10px}
+  .gameText {padding:16px}
+}
+@media(max-width:850px){
+  #sections {order:3;flex:1 0 100%;display:grid;grid-template-columns:repeat(3,1fr)}
+  #sections a {text-align:center;padding:7px}
+  .courseLayout {display:block}
+  #contents {display:none}
+  #chapters {padding:0 0 12px}
+  .pathTop strong {font-size:18px}
+  #courseMeter {margin:6px 0}
+  #compactChapter {display:flex;align-items:center;gap:10px}
+  #compactChapter select {flex:1;margin:0;min-width:0}
+  #topicLabel {display:flex;gap:8px}
+  #chooseStep {margin:0}
+  .area {margin-top:15px}
+  .gameList {grid-template-columns:1fr}
+  .gameList article {display:grid;grid-template-columns:32% 1fr}
+  .art {height:100%;min-height:150px}
+  .flag {top:calc(31% - 33px)}
+  .writing span {font-size:40px;width:36%;height:64px}
+}
+@media(max-width:580px){
+  header .wrap {padding-block:7px}
+  .brand {max-width:none;flex:1;min-width:0;font-size:clamp(15px,4.7vw,19px);text-wrap:balance;line-height:1.08}
+  .area {margin-top:10px}
+  #sections {padding:3px;gap:0}
+  #sections a {font-size:14px}
+  .pathTop,#courseMeter {display:none}
+  #chapters {padding-bottom:8px}
+  .courseBanner,.gameBanner {padding:13px 15px}
+  .courseBanner h1,.gameBanner h1 {font-size:26px;max-width:83%;margin:0;letter-spacing:-.6px}
+  .courseBanner p,.gameBanner p {font-size:14px;max-width:80%;margin-top:5px}
+  .courseBanner .scene,.gameBanner .scene {left:72%;opacity:.62}
+  .stepTools {margin:10px 0;gap:6px;align-items:center}
+  #topicLabel {display:block;font-size:13px}
+  #chooseStep {margin-top:3px}
+  #unitProgress {font-size:12px;padding:20px 0 0}
+  #learnCard {padding:17px;line-height:1.55}
+  #learnCard h2 {font-size:22px}
+  #learnCard .teaching {font-size:16px}
+  .example,.learnFeedback,.lessonHint {padding:12px}
+  #courseResources button {padding:6px;font-size:13px}
+  #courseSave {margin-left:6px}
+  .gameList article {display:flex}
+  .art {height:100px;min-height:100px}
+  .writing span {height:66px;width:66px}
+  .gameText h2 {font-size:27px}
+  .gameText p {margin:0 0 14px;font-size:15px}
+  .lessonActions button {font-size:15px;padding-inline:12px}
+  .learnChoices button {font-size:16px}
+}

@@ -1,0 +1,148 @@
+#handwriting {
+  width:min(780px,96%);
+  padding:12px 24px 24px;
+  max-height:96dvh;
+  overscroll-behavior:contain;
+}
+#handwriting button {touch-action:manipulation}
+#handwriting .dialogHead {
+  border-bottom:1px solid var(--line);
+  padding:0 0 10px;
+}
+#handwriting .hw-layout {
+  display:grid;
+  grid-template-columns:minmax(255px,320px) minmax(0,1fr);
+  grid-template-areas:"editor prompt" "editor actions";
+  grid-template-rows:auto 1fr;
+  gap:20px 28px;
+  margin-top:16px;
+}
+#handwriting .hw-editor {grid-area:editor}
+#handwriting .hw-prompt {grid-area:prompt}
+#handwriting .hw-actions {grid-area:actions}
+#handwriting .hw-pickers {
+  display:grid;
+  gap:10px;
+  grid-template-columns:minmax(0,2fr) minmax(0,3fr);
+}
+#handwriting .hw-pickers label {min-width:0}
+#handwriting .hw-pickers select {padding:8px}
+#handwriting .hw-line,
+#handwriting .hw-position {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:6px;
+}
+#handwriting .hw-line {margin-block:10px}
+#hwReading {font-size:clamp(20px,4vw,27px);font-weight:550;line-height:1.2}
+#hwReveal {font-size:14px;color:var(--jade);border-color:transparent;padding:6px;flex-shrink:0}
+#hwSlots,#hwModel {
+  display:grid;
+  grid-template-columns:repeat(var(--hw-size),minmax(0,64px));
+  gap:5px;
+}
+#hwSlots button {
+  position:relative;
+  padding:0;
+  overflow:hidden;
+  line-height:1;
+  background:#fafbf8;
+  border-radius:9px;
+}
+#hwSlots button[aria-pressed=true] {
+  border-color:var(--jade);
+  box-shadow:inset 0 0 0 1px var(--jade);
+  background:#e9f4ed;
+}
+#hwSlots canvas {width:100%;height:auto;display:block}
+#hwSlots span {
+  display:block;
+  line-height:1.3;
+  padding-bottom:2px;
+  font-size:12px;
+  font-weight:650;
+  color:var(--grey);
+}
+#hwSlots [data-state=close] span {color:var(--jade);background:#d6ecdf}
+#hwSlots [data-state=retry] span {color:#963d27;background:#ffe4d7}
+#hwModel {font-size:24px;text-align:center;line-height:1.45}
+#handwriting .hw-tools,
+#handwriting .hw-actions nav {
+  display:grid;
+  gap:8px;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+}
+#handwriting .hw-tools {grid-template-columns:repeat(3,minmax(0,1fr))}
+#handwriting .hw-position {font-size:15px}
+#handwriting .hw-position button {font-size:20px;padding:4px 12px;min-width:44px}
+#handwriting .hw-tools button,
+#handwriting .hw-actions button {padding:8px 4px;font-size:15px}
+#hwBoard {
+  display:block;
+  width:100%;
+  height:auto;
+  margin:8px auto;
+  background:
+    linear-gradient(90deg,transparent 49.7%,#dce4dc 50%,transparent 50.3%),
+    linear-gradient(transparent 49.7%,#dce4dc 50%,transparent 50.3%),#fffefa;
+  outline:1px solid #becfc3;
+  border-radius:14px;
+  cursor:crosshair;
+  touch-action:none;
+  user-select:none;
+  -webkit-user-select:none;
+  -webkit-touch-callout:none;
+}
+#hwTrace[aria-pressed=true] {border-color:var(--jade);color:var(--jade);background:#dbeee2}
+#hwResult {
+  margin:12px 0;
+  background:#f0f5ee;
+  padding:12px 14px;
+  border-radius:11px;
+  font-size:15px;
+  white-space:pre-line;
+}
+#handwriting .hw-actions small {display:block;margin-top:12px;font-size:13px}
+@media (max-width:760px) {
+  #handwriting {width:min(450px,96%);padding:8px 14px 14px}
+  #handwriting .dialogHead {padding:0 0 5px}
+  #handwriting .dialogHead strong {font-size:22px}
+  #handwriting .hw-layout {
+    grid-template-columns:minmax(0,1fr);
+    grid-template-areas:"prompt" "editor" "actions";
+    grid-template-rows:auto;
+    gap:10px;
+    margin-top:8px;
+  }
+  #handwriting .hw-pickers label {font-size:12px}
+  #handwriting .hw-pickers select {margin-top:0}
+  #handwriting .hw-line {margin:1px 0 3px}
+  #hwSlots,#hwModel {justify-content:center;grid-template-columns:repeat(var(--hw-size),minmax(0,49px));gap:4px}
+  #hwBoard {width:min(100%,clamp(206px,34svh,310px))}
+  #hwResult {padding:8px 10px;margin:8px 0;font-size:14px}
+  #handwriting .hw-actions small {margin-top:8px}
+}
+@media (max-width:380px) {
+  #handwriting .hw-actions button {font-size:14px}
+  #handwriting .hw-pickers {gap:6px;grid-template-columns:110px minmax(0,1fr)}
+  #handwriting .dialogHead strong {font-size:19px}
+  #hwSlots span {font-size:11px}
+}
+
+@media (max-height:520px) and (min-width:560px) {
+  #handwriting {width:min(760px,98%);padding:6px 12px 12px}
+  #handwriting .hw-layout {
+    grid-template-columns:clamp(180px,54svh,280px) minmax(0,1fr);
+    grid-template-areas:"editor prompt" "editor actions";
+    grid-template-rows:auto 1fr;
+    column-gap:16px;
+    row-gap:8px;
+    margin-top:6px;
+  }
+  #handwriting .hw-editor {position:sticky;top:56px;align-self:start}
+  #hwBoard {width:100%;margin:5px auto}
+  #handwriting .hw-position {gap:2px;font-size:13px}
+  #handwriting .hw-tools {gap:4px}
+  #handwriting .hw-tools button {font-size:14px}
+}

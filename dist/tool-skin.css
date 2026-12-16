@@ -1,0 +1,246 @@
+/* Shared surfaces for the tools in the Japanese study notebook. */
+:is(#mock,#library,#handwriting,#dashboard,#kanaReference,#quickReview,#quest,#speedrun) {
+  --tool-ink:#203e3c;
+  --tool-paper:#fffdf5;
+  --tool-rule:#d8d3bd;
+  --tool-red:#ac402d;
+  --tool-pine:#174f49;
+  color:var(--tool-ink);
+  box-shadow:0 24px 88px #0b252551,0 2px 8px #17282320;
+}
+:is(#mock,#library,#handwriting,#dashboard,#kanaReference,#quickReview,#quest,#speedrun)::backdrop {
+  background:rgb(24 43 43 / .65);
+}
+:is(#mock,#library,#handwriting,#dashboard,#kanaReference,#quickReview,#quest,#speedrun) :is(button,input,select,textarea,summary):focus-visible {
+  outline:3px solid #c25c20;
+  outline-offset:2px;
+}
+:is(#mock,#library,#handwriting,#dashboard,#kanaReference,#quickReview,#quest,#speedrun) select {
+  background-color:#fffef9;
+  border-color:#a7b1a3;
+}
+:is(#handwriting,#dashboard,#library,#kanaReference) .dialogHead strong,
+#quickReview .qr-head strong,#quest .q-head strong {
+  letter-spacing:-.025em;
+  line-height:1.15;
+}
+:is(#handwriting,#dashboard,#library,#kanaReference) .dialogHead button,
+#quickReview .qr-head button,#quest .q-head button,#speedrun .sr-exit {
+  background:#fffdf6;
+  color:#244640;
+  border-color:#bfc6b7;
+  border-radius:8px;
+}
+
+/* A ruled exam booklet with red pencil corrections and a flourished cover rule. */
+dialog#mock {
+  border:1px solid #b3afa0;
+  border-radius:10px;
+  background:var(--tool-paper);
+}
+dialog#mock .mock-head {
+  background:linear-gradient(90deg,#f7f5e9,#fffdf5);
+  padding-block:10px;
+  border-block:4px solid #263e45;
+  border-bottom:3px double #82918b;
+}
+dialog#mock .mock-head b {
+  font:600 clamp(18px,2.6vw,23px)/1.16 Georgia,serif;
+  letter-spacing:-.025em;
+}
+dialog#mock .mock-body {
+  background:linear-gradient(to right,transparent calc(100% - 7px),#f4f1df calc(100% - 7px));
+}
+dialog#mock .mock-body h2 {
+  font-family:Georgia,serif;
+  font-weight:600;
+  color:#283a44;
+}
+dialog#mock .mock-body h3 {
+  border-block-end:3px double #b8bbaa;
+  padding-bottom:4px;
+  color:#364d4a;
+}
+dialog#mock .mock-clock {
+  border:1px solid #bdc7be;
+  background:#eef1e7;
+  color:#253b3b;
+  border-radius:4px;
+  padding:2px 9px;
+  font:700 18px/1.45 ui-monospace,SFMono-Regular,monospace;
+}
+dialog#mock .mock-clock[data-urgent=true] {
+  color:#832b20;
+  border-color:#ad4939;
+  background:#ffeadb;
+}
+dialog#mock .mock-rows {gap:0}
+dialog#mock .mock-rows div {
+  align-items:baseline;
+  padding-block:10px;
+  border-bottom:1px dashed #bec2b0;
+}
+dialog#mock .mock-rows div:last-child {border-bottom:3px double #aeb5a5}
+dialog#mock .mock-item {
+  border-top:1px solid #d6d9c9;
+  padding-inline-start:12px;
+  box-shadow:inset 2px 0 0 #b9c7b6;
+}
+dialog#mock .mock-item small {color:#36564d;font-weight:650}
+dialog#mock .mock-key {
+  background:#edf3e6;
+  border-inline-start:4px solid #487464;
+  border-radius:2px 8px 8px 2px;
+}
+dialog#mock .mock-item[data-mark="0"] .mock-key {
+  background:#fbebde;
+  border-inline-start-color:var(--tool-red);
+}
+dialog#mock .mock-item[data-mark="0"] .mock-actions button[aria-pressed=true] {
+  background:#943f31;
+  border-color:#943f31;
+  color:#fff;
+}
+dialog#mock .mock-repair {
+  background:#f6efd9;
+  border:1px solid #d5c698;
+  border-inline-start:4px solid #ae7b2c;
+}
+
+/* Sumi desk. The canvas retains its intrinsic dimensions and pointer geometry. */
+#handwriting {
+  border:1px solid #c1b497;
+  border-top:5px solid #a44734;
+  border-radius:15px;
+  background:linear-gradient(135deg,#f9f2df,#fffdf6 44%,#f7f3e7);
+}
+#handwriting .dialogHead {background:#fbf6e9;border-bottom:2px solid #d9c9a3}
+#hwTitle {color:#4b342e}
+#hwBoard {
+  background:
+    linear-gradient(90deg,transparent 49.75%,#d0bba0 50%,transparent 50.25%),
+    linear-gradient(transparent 49.75%,#d0bba0 50%,transparent 50.25%),
+    repeating-linear-gradient(45deg,#fffdf5 0 3px,#fcf9ef 3px 4px);
+  outline:1px solid #af977a;
+  border-radius:3px;
+  box-shadow:0 2px 0 2px #e4d6b9,0 4px 0 3px #a7916e;
+}
+#handwriting .hw-tools {margin-top:13px}
+#handwriting .hw-tools button {border-color:#beb59d;border-radius:5px;background:#fdfaf0}
+#handwriting #hwTrace[aria-pressed=true] {border-color:#316958;background:#daebd8;color:#154738}
+#hwModel {font-family:"Yu Mincho","Hiragino Mincho ProN","Noto Serif CJK JP",serif;color:#753e30}
+#hwSlots button {border-radius:5px;background:#fffdf5}
+#hwSlots button[aria-pressed=true] {border-color:#8f5038;box-shadow:inset 0 0 0 1px #8f5038;background:#f7eddf}
+#handwriting #hwResult {background:#f8eed5;border-left:3px solid #ac8550;border-radius:3px 8px 8px 3px}
+
+/* Book cloth, a shelf lip and a quiet page surround for long reading. */
+#library {
+  background:#f7f3e7;
+  border:1px solid #bba782;
+  border-left:6px solid #935037;
+}
+#library .dialogHead {
+  background:#f7f3e7;
+  border-bottom:3px double #bcac8e;
+}
+#library .dialogHead strong {color:#593a2b}
+#reader nav:first-child {
+  background:#eae5d1;
+  border-bottom:4px solid #b99668;
+  border-radius:6px;
+  padding:9px;
+}
+#reader nav:nth-child(2) button {border-radius:6px}
+#reader #coach {
+  border-left:3px solid #b58640;
+  padding-left:12px;
+  color:#4f493c;
+}
+#reader #sheet {margin-top:12px;background:#fffdf5;outline:1px solid #d9d0bc;box-shadow:0 3px 8px #5a422520}
+#reader a {text-underline-offset:.18em}
+#kanaReference {
+  background:#faf7eb;
+  border:1px solid #bdc1a8;
+  border-top:5px solid #2b6a65;
+}
+#kanaReference .dialogHead {background:#faf7eb;border-bottom:1px solid #d3cfb4}
+#kanaReference #chart h3 {font-family:Georgia,serif;letter-spacing:-.02em;color:#2d534c}
+#kanaReference #chart button {border-color:#c9c8b2;background:#fffdf7}
+#kanaReference #chart button:hover {background:#e2eee3;border-color:#518676}
+
+/* Progress and quick review share the chapter notebook's page tabs. */
+#dashboard,#quickReview {
+  border:1px solid #a8bbac;
+  border-top:5px solid #376c5c;
+  background:var(--tool-paper);
+}
+#dashboard .dialogHead {border-bottom:3px double #b5bdab;background:var(--tool-paper)}
+#dashboard #courseReport {
+  margin-top:14px;
+  background:radial-gradient(ellipse at 90% -20%,#badcc9,transparent 57%),#e4eee1;
+  border:1px solid #aec8b2;
+}
+#dashboard .reviewPriority {border-left:3px solid #a87034;border-radius:4px 9px 9px 4px}
+#dashboard #breakdown button {background:#fffdf7;border-radius:7px;align-items:center;border-color:#d7d4bf}
+#dashboard #breakdown span {color:#2c5549;background:#edf2e8;border-radius:4px;font-size:.875rem;padding:2px 6px}
+#quickReview .qr-head {
+  background:repeating-linear-gradient(130deg,transparent 0 9px,#294d4b0a 9px 10px) right/85px 100% no-repeat,#e5eddf;
+  border-bottom:1px solid #b9c9b8;
+}
+#quickReview .qr-main {background:#fffdf5}
+#quickReview .qr-note {background:#f4edda;border-left:4px solid #bc8a48;border-radius:3px 10px 10px 3px}
+#quickReview .qr-sizes span {border-color:#b7c4b4;border-radius:6px}
+#quickReview .qr-sizes input:checked+span {background:#dce9d7;border-color:#39745c}
+#quickReview .qr-options button {border-radius:7px}
+#quickReview .qr-options kbd {border:1px solid #c9cebb;background:#f7f7eb;color:#354d41}
+#quickReview progress {accent-color:#326c5c}
+
+/* The stopwatch sits on a track-inspired dashboard with fluorescent lane marks. */
+#speedrun {
+  background:#fcfbf1;
+  --speed-dark:#233b3d;
+  --speed-lime:#e6ef8b;
+  border:2px solid var(--speed-dark);
+  border-radius:16px;
+}
+#speedrun .sr-head {
+  color:#fffdf0;
+  background:repeating-linear-gradient(120deg,transparent 0 14px,#4f727320 14px 22px) right/50% 100% no-repeat,var(--speed-dark);
+  border-bottom:4px solid var(--speed-lime);
+}
+#speedrun .sr-head strong {
+  font:750 clamp(19px,3vw,24px)/1.1 system-ui,sans-serif;
+  letter-spacing:-.035em;
+}
+#speedrun .sr-head strong::before {background:var(--speed-lime);box-shadow:-4px 0 var(--speed-dark),-8px 0 #b5cbe1}
+#speedrun .sr-start {background:var(--speed-dark);border-color:var(--speed-dark);color:white;font-weight:700}
+#speedrun .sr-start:hover:enabled {background:#345857}
+#speedrun .sr-times label:has(:checked) {background:#ecf0b9;border-color:#687e39;color:#354321}
+#speedrun .sr-stats {background:var(--speed-dark);color:#fffdf0;border-radius:7px}
+#speedrun .sr-stats small {color:#d6e0d3;letter-spacing:.025em}
+#speedrun .sr-stats b {color:var(--speed-lime);font-family:ui-monospace,SFMono-Regular,monospace}
+#speedrun .sr-stats div+div {border-color:#526762}
+#speedrun .sr-stats .sr-urgent {color:#ffb09b}
+#speedrun .sr-track {height:7px;background:#dbe1d3}
+#speedrun .sr-track div {background:#4e8063}
+#speedrun .sr-options button {border-radius:8px}
+#speedrun .sr-question {background:linear-gradient(90deg,transparent,#fffdf5 45%,transparent)}
+
+/* Keep the older mountain climb visually related to the new trail. */
+#quest {border:2px solid #335755;background:#f7f5e9}
+#quest .q-head {background:#204c4b;color:#faf6e3;border-bottom:3px solid #e6be76}
+#quest .q-head small {color:#dce5d8}
+#quest .q-landscape {border:1px solid #869d8c;box-shadow:0 3px 0 #e3dfc8}
+#quest .q-tile:enabled {border-color:#b4c2aa;background:#fffdf3}
+#quest .q-tile:enabled:hover {background:#eff3e4;border-color:#58826f}
+#quest .q-record {border:1px solid #b6cbb2}
+#quest .q-status {background:#284744;border-bottom:3px solid #b48749}
+#quest .q-feedback {border-left:4px solid #4c8164}
+#quest .q-miss {border-left-color:#b85135}
+
+@media (max-width:420px) {
+  #reader nav:first-child {gap:5px;padding:6px}
+  #reader nav:first-child select {min-width:min(100%,113px)}
+  #dashboard #breakdown button {flex-wrap:wrap}
+  dialog#mock .mock-item {padding-inline-start:8px}
+}

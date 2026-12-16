@@ -1,0 +1,8 @@
+#fieldTools{width:min(42rem,94vw);max-height:86dvh;padding:clamp(1rem,3vw,2rem);background:#fffaf0;color:#203452;border:2px solid #253a58;border-radius:.8rem;overscroll-behavior:contain}
+#fieldTools::backdrop{background:#132438a8}
+#fieldTools header,#fieldTools nav{position:static;display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;background:transparent;color:inherit;padding:0;box-shadow:none}
+#fieldTools header{justify-content:space-between}#fieldTools nav{padding-block:1rem}
+#fieldTools [aria-pressed=true]{background:#283f5c;color:white}
+#fieldTools input,#fieldTools select{display:block;width:100%;font-size:1rem;margin:.4rem 0 1rem}
+#fieldTools table{border-collapse:collapse;width:100%;margin:1rem 0;font-size:clamp(.83rem,3vw,1rem)}#fieldTools td,#fieldTools th{text-align:left;border-bottom:1px solid #ccc1ad;padding:.4rem .15rem}
+.fieldResults{display:grid;gap:.5rem;margin-top:1rem}.fieldResults button{text-align:start}.fieldResults small{display:block;font-weight:normal}

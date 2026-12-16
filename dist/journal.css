@@ -1,0 +1,88 @@
+/* Field notebook pages and illustrated journeys */
+:root{--ink:#193f3c;--paper:#f6f2e6;--jade:#205e51;--stamp:#a54130;--edge:#bfcbba}
+body{background:radial-gradient(#79917d29 .7px,transparent .8px) 0 0/7px 7px,var(--paper)}
+.wrap{width:min(1210px,94%)}
+.icon-source{position:absolute;width:0;height:0;overflow:hidden}
+.ui-icon{height:1.15em;width:1.15em;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;vertical-align:middle;flex:none}
+header{background:#fffdf5;border-top:4px solid var(--stamp);border-bottom-color:#b9c3b4}
+.brand{display:inline-flex;align-items:center;gap:8px;color:var(--ink);text-decoration:none}
+#sections{border-radius:8px;background:#e6eadc;border:1px solid var(--edge)}
+#sections a,header nav button,.atlas-open,.review-open{display:inline-flex;align-items:center;justify-content:center;gap:6px}
+#sections a{border-radius:5px}
+#sections a[aria-current=page]{background:var(--ink);color:#fffdf3}
+#mockBtn{background:var(--stamp);border-color:#843a2b}
+#chapters,#rail{background:#fffdf1;border:1px solid var(--edge);border-top:4px solid #416f5d;border-radius:4px 4px 13px 4px;padding:13px 10px;box-shadow:2px 3px 0 #d9dccd}
+#contents{gap:1px}
+#contents button,#rail button{border-radius:5px;padding-block:5px}
+#contents small,#rail small{color:#785036;border-bottom:1px dashed #c9cdbc;letter-spacing:1.2px}
+.chapterNum{height:25px;flex-basis:25px;border-radius:5px;font:600 12px monospace}
+.rail-title,.pathTop strong{font:600 22px Georgia,serif}
+.atlas-open,.review-open{background:#214d44;color:white;border:1px solid var(--jade);border-radius:7px}
+.atlas-open{width:100%;margin-bottom:4px}
+.atlas-open:hover:enabled,.review-open:hover:enabled{background:#346454;color:white}
+.postcard,.intro .banner{isolation:isolate;border:1px solid #acbaa8;border-radius:5px 17px 6px 6px;box-shadow:2px 3px 0 #cfd2bf;background:#e7ecd9}
+.postcard{min-height:180px;padding:23px 27px}
+.postcard .scene,.intro .scene{inset:0 0 0 auto;width:55%;background:url(journal-art/station.svg) 65% 58%/cover;mask-image:linear-gradient(to right,transparent,#000 22%);opacity:1}
+.postcard .scene div,.intro .scene div{display:none}
+.postcard[data-landscape=bridge]{background:#f7e6cb}
+.postcard[data-landscape=bridge] .scene{filter:sepia(.22)}
+.postcard[data-landscape=harbor]{background:#dce9e7}
+.postcard h1,.intro .banner h1{max-width:51%;font-size:clamp(34px,4vw,51px);line-height:1.04}
+.postcard p{max-width:46%}
+.chapter-stamp{position:absolute;right:11px;bottom:10px;display:grid;place-items:center;min-width:42px;padding:4px;border:3px double #9e402e;transform:rotate(5deg);background:#fff4dfed;border-radius:5px;color:#8f392d;line-height:1}
+.chapter-stamp b{font:600 23px/1 serif}
+.chapter-stamp i{font:600 11px monospace}
+#chapterLabel{color:#49614e;display:inline-block;border-bottom:2px solid #ad523c;padding-bottom:3px}
+.chapter-completion{display:grid;gap:4px;justify-items:end}
+#sectionTrack{display:flex;gap:3px}
+#sectionTrack i{width:11px;height:4px;border-radius:2px;background:#cbd2c2}
+#sectionTrack i.current{background:#af5238}
+#sectionTrack i.done{background:var(--jade)}
+#learnCard,.workspace>article{background:#fffef8;border:1px solid #bcc8b9;border-left:5px solid #b5523b;border-radius:5px 14px 6px 5px;box-shadow:2px 3px 0 #cdd1bd,4px 6px 0 #e3e3d4}
+#learnCard h2{font-family:Georgia,serif;line-height:1.25}
+#learnCard .testPrompt{font-family:inherit}
+#learnCard .eyebrow{display:inline-block;background:#e4eedf;color:#365b47;border-radius:4px;padding:3px 9px}
+.example{border-radius:2px 9px 5px 3px;border:1px solid #d6c7ae;border-left:4px solid #bb7050;background:repeating-linear-gradient(transparent 0 29px,#b0a16c24 29px 30px),#fcf3df}
+.chapter-shelf{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:17px 0 6px}
+#courseResources{margin:0}
+#courseResources button{border-bottom:1px dotted #b1b8a7;border-radius:2px}
+#filters{background:#e8ecdf;border:1px solid var(--edge);border-radius:8px;padding:11px}
+.workspace>article{border-left-color:#3a637a}
+.cardTop{background:#edf1e8;border-bottom:1px dashed var(--edge)}
+#rail button:before{background:#e4ead9;border-radius:4px}
+#rail button:nth-of-type(n+6):before{color:#78542c;background:#f2e5cf}
+#rail button:nth-of-type(n+14):before{color:#335877;background:#e3edf2}
+.gallery-head{background:transparent;padding:0 0 10px;border-bottom:1px solid #b9c1ae;border-radius:0}
+.gallery-head .scene,.gallery-head>small{display:none}
+.gallery-head h1,.gallery-head p{max-width:100%}
+.trail-feature{isolation:isolate;position:relative;overflow:hidden;color:#f9f2da;background:#172e3d;border:1px solid #2b4650;border-radius:6px 19px 6px 6px;margin:16px 0}
+.trail-feature-art{position:absolute;z-index:-1;inset:0 0 0 33%;background:#213747 url(lantern/dusk.svg) center/cover;display:flex;align-items:end;justify-content:space-evenly}
+.trail-feature-art:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#172e3d,transparent 40%)}
+.trail-feature-art img{position:relative;object-fit:contain;max-width:34%;height:auto;margin-bottom:8px}
+.trail-feature-art img+img{align-self:start;margin-top:14px}
+.trail-feature-copy{padding:clamp(24px,3vw,40px);width:48%}
+.trail-feature-copy h2{font:500 clamp(40px,4.4vw,60px)/1.05 Georgia,serif;margin:8px 0;color:#ffefc9}
+.trail-feature-copy small{color:#f4c283;text-transform:uppercase;letter-spacing:1.4px}
+#trailPlay{background:#ffcf88;color:#242f32;border-color:#ffe8b7}
+.gameList article{border-radius:5px 13px 7px 5px;border:1px solid var(--edge);box-shadow:2px 3px 0 #d2d7c6}
+.gameText{background:#fffdf4}
+#atlas{background:#fcf9eb;width:min(880px,96%)}
+#atlas .dialogHead{background:#fcf9eb;border-bottom:1px dashed #95ad9d}
+.atlas-summary{display:flex;justify-content:space-between;align-items:center}
+.atlas-summary>.ui-icon{width:37px;height:37px;color:var(--stamp)}
+#atlasStatus{font-weight:bold}
+#atlasSearch{display:block;width:100%;margin-block:5px 14px}
+.atlas-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(195px,1fr));gap:7px}
+.atlas-cell{background:#fffef8;border:1px solid var(--edge);border-radius:5px}
+.atlas-chapter{background:transparent;border:0;text-align:left;width:100%;display:flex;align-items:center;gap:11px;padding:10px}
+.atlas-chapter>span{display:grid}.atlas-count{font-size:13px}
+.atlas-stamp{flex:0 0 39px;text-align:center;border:3px double #547d65;color:#547d65;border-radius:4px;transform:rotate(-4deg);font:500 24px/1.5 serif}
+.collected .atlas-stamp{color:var(--stamp);border-color:var(--stamp);background:#fff0d6}
+.atlas-hit{width:100%;background:transparent;border:0;border-top:1px dashed var(--edge);font-size:14px;text-align:left}
+.kanji-index{padding:9px 13px;background:#eaf0e2;border-radius:7px}
+.kanji-row{padding-block:6px;border-top:1px dashed #a3b6a2}
+.kanji-row p{margin:3px 0;font:20px/1.55 serif}
+@media(max-width:1020px){header nav[aria-label="Study tools"] .ui-icon{display:none}}
+@media(max-width:850px){#chapters{display:flex;align-items:center;gap:6px;padding:0 0 10px;background:none;border:none;box-shadow:none}.pathTop,#courseMeter{display:none}#compactChapter{min-width:0;flex:1}#atlasBtn{width:auto;margin:0}.postcard{min-height:153px}.intro .banner{min-height:100px}}
+@media(max-width:580px){.brand img{width:27px;height:27px}.brand{gap:4px}#chapters .atlas-open{font-size:13px;padding:6px}.postcard{padding:14px}.postcard h1,.intro .banner h1{max-width:71%;font-size:29px}.postcard p{max-width:65%;font-size:14px}.postcard .scene,.intro .scene{inset:0 0 0 auto;width:36%}.chapter-stamp{min-width:31px}.chapter-stamp b{font-size:16px}#chapterLabel{font-size:11px}.gallery-head{padding-left:0}.trail-feature-art{position:relative;inset:auto;z-index:0;height:122px}.trail-feature-art img{height:95%;width:auto}.trail-feature-art img+img{height:60%}.trail-feature-copy{width:100%;padding:16px}.trail-feature-copy h2{font-size:36px}.trail-feature-copy p{margin:6px 0 12px}#sectionTrack i{width:6px}#compactChapter{font-size:0;gap:0}#unitProgress{padding-top:0}#atlasBtn .ui-icon{display:none}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.001ms!important;transition-duration:.001ms!important}}

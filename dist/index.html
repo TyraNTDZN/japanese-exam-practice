@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#173b3b">
+<link rel="icon" href="journal-art/app-mark.svg" type="image/svg+xml">
+<title>Japanese Exam Practice · JAPC11</title>
+<link rel="stylesheet" href="study.css">
+<link rel="stylesheet" href="handwriting.css">
+<link rel="stylesheet" href="speedrun.css">
+<link rel="stylesheet" href="quest.css">
+<link rel="stylesheet" href="course.css">
+<link rel="stylesheet" href="review.css">
+<link rel="stylesheet" href="journal.css">
+<link rel="stylesheet" href="tool-skin.css">
+<link rel="stylesheet" href="trail.css">
+<link rel="stylesheet" href="field-tools.css">
+<link rel="stylesheet" href="language-rooms.css">
+<link rel="stylesheet" href="nav.css">
+</head><body><svg class="icon-source" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><symbol id="j-book" viewBox="0 0 24 24"><path d="M3 5.2c3.4-1.6 6.1-1.2 9 .6 2.9-1.8 5.6-2.2 9-.6v14c-3.1-1.6-6.1-1.2-9 .7-2.9-1.9-5.9-2.3-9-.7zM12 6v14"/></symbol><symbol id="j-cards" viewBox="0 0 24 24"><rect x="7" y="6" width="13" height="15" rx="2"/><path d="M4 17 2.6 5a2 2 0 0 1 1.8-2.1l10.5-1M11 12h5m-5 4h3"/></symbol><symbol id="j-play" viewBox="0 0 24 24"><path d="M8 8h8c3 0 4 2.8 5.1 8.6.6 3.2-1.7 3.9-4.1 1.3L15.2 16H8.8L7 17.9c-2.4 2.6-4.7 1.9-4.1-1.3C4 10.8 5 8 8 8Zm-1.4 4.2h4.2m-2.1-2v4.1"/><circle cx="16.2" cy="12.2" r=".8"/></symbol><symbol id="j-atlas" viewBox="0 0 24 24"><path d="m3 5 6-2 6 2 6-2v16l-6 2-6-2-6 2V5Zm6-2v16m6-14v16"/></symbol><symbol id="j-leaf" viewBox="0 0 24 24"><path d="M4 20c1.8-5.5 5.4-9.5 10.8-12.5M5 16C2.5 8 8 3.2 20.5 3c.4 11.6-5.2 17.4-14 14"/></symbol><symbol id="j-spark" viewBox="0 0 24 24"><path d="m12 2 2.1 6.4L21 11l-6.9 2.5L12 21l-2.5-7.5L3 11l6.5-2.6L12 2Z"/></symbol><symbol id="j-plane" viewBox="0 0 24 24"><path d="m3 11 18-7-6.3 16-3.6-6.6L3 11Zm8.1 2.4L21 4"/></symbol><symbol id="j-pen" viewBox="0 0 24 24"><path d="m5 15 11-11 4 4L9 19l-5 1 1-5Zm9-9 4 4"/></symbol><symbol id="j-bars" viewBox="0 0 24 24"><path d="M4 20h17M6 17v-6h3v6m3 0V7h3v10m3 0V3h3v14"/></symbol><symbol id="j-paper" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6m-6 4h5"/></symbol><symbol id="j-books" viewBox="0 0 24 24"><path d="M3 4h4v16H3zm6 0h4v16H9zm6 2 3.7-1 4.1 14.2-3.8 1.1z"/></symbol><symbol id="j-clock" viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v5l3 2M9 2h6"/></symbol><symbol id="j-stamp" viewBox="0 0 24 24"><path d="M5 18h14v3H5zm2-1v-3c3-1 3-2.5 2-4.7A3.6 3.6 0 1 1 15 9c-1.2 2.3-.9 3.9 2 5v3"/></symbol></defs></svg>
+<header><div class="wrap">
+<a class="brand" href="#learn"><img src="journal-art/app-mark.svg" width="39" height="39" alt=""><span>Japanese Exam Practice</span></a>
+<nav id="sections" aria-label="Study areas">
+<a href="#learn"><svg class="ui-icon" aria-hidden="true"><use href="#j-book"></use></svg>Learn</a><a href="#drills"><svg class="ui-icon" aria-hidden="true"><use href="#j-pen"></use></svg>Practice</a><a href="#review"><svg class="ui-icon" aria-hidden="true"><use href="#j-cards"></use></svg>Review</a><a href="#exam"><svg class="ui-icon" aria-hidden="true"><use href="#j-paper"></use></svg>Exam</a><a href="#games"><svg class="ui-icon" aria-hidden="true"><use href="#j-play"></use></svg>Games</a>
+</nav>
+<nav aria-label="Study tools">
+<button id="bookBtn"><svg class="ui-icon" aria-hidden="true" focusable="false"><use href="#j-books"></use></svg>Books</button><button data-field-tools="search">Search</button>
+</nav></div></header>
+<main class="wrap">
+<section id="learn" class="area">
+  <details class="field-map"><summary>Lesson map <span>Genki I · 12 chapters</span></summary><nav id="fieldStops" aria-label="Genki lesson map"></nav></details>
+  <div class="courseLayout journal-layout">
+    <aside id="chapters" aria-label="Chapter list">
+      <div class="pathTop"><strong>Chapters</strong><small id="courseCount"></small></div>
+      <progress id="courseMeter" aria-label="Chapters completed"></progress>
+      <label id="compactChapter">Chapter<select id="chooseChapter"></select></label>
+      <button id="atlasBtn" class="atlas-open" aria-haspopup="dialog"><svg class="ui-icon" aria-hidden="true" focusable="false"><use href="#j-atlas"></use></svg>Chapter atlas</button>
+      <nav id="contents" aria-label="Choose a chapter"></nav>
+    </aside>
+    <div id="courseBody">
+      <div class="banner courseBanner postcard" data-landscape="spring">
+        <div class="scene" aria-hidden="true"><div class="sun"></div><div class="peak"></div><div class="snow"></div><div class="hill"></div></div>
+        <small id="chapterLabel"></small>
+        <h1 id="chapterName"></h1>
+        <p id="goal"></p>
+        <span class="chapter-stamp" aria-hidden="true"><b id="chapterGlyph">会</b><i id="chapterSerial">01</i></span>
+      </div>
+      <nav class="stepTools">
+        <label id="topicLabel">Section<select id="chooseStep"></select></label>
+        <div class="chapter-completion"><span id="unitProgress"></span><span id="sectionTrack" aria-hidden="true"></span></div>
+      </nav>
+      <article id="learnCard" tabindex="-1"></article>
+      <div class="chapter-shelf"><button id="reviewBtn" class="review-open" aria-haspopup="dialog"><svg class="ui-icon" aria-hidden="true" focusable="false"><use href="#j-cards"></use></svg>Quick review</button><nav id="courseResources" aria-label="More practice"></nav></div>
+      <small id="courseSave">Progress saves in this browser.</small>
+    </div>
+  </div>
+</section>
+<section id="drills" class="area" hidden>
+<div class="intro">
+<div class="banner">
+<div class="scene" aria-hidden="true"><div class="sun"></div><div class="peak"></div><div class="snow"></div><div class="hill"></div></div>
+<small>JAPC11　 /　 GENKI I</small>
+<h1 id="pageTitle">Exam mix</h1>
+<div id="sessionLine"></div>
+</div>
+<nav class="shortcuts" aria-label="Extra practice">
+ <button data-field-tools="forms">Conjugation explorer</button>
+ <button data-field-tools="drill">て-form practice</button>
+ <button id="writeBtn" aria-haspopup="dialog"><span class="penIcon" aria-hidden="true"></span>Write words</button>
+ <button id="speedBtn" aria-haspopup="dialog"><span class="timeIcon" aria-hidden="true"></span>Speedrun</button>
+ <button data-open="reviewBtn" aria-haspopup="dialog"><svg class="ui-icon" aria-hidden="true" focusable="false"><use href="#j-cards"></use></svg>Quick review</button>
+</nav>
+</div>
+<nav class="room-links" aria-label="Language workshops"><button data-language-room="Listening">Listening room</button><button data-language-room="Speaking">Speaking room</button><button data-language-room="Reading">Reading room</button><button data-language-room="Writing">Writing workshop</button></nav>
+<div class="layout">
+<aside id="rail" aria-label="Practice modes"><strong class="rail-title">Drill index</strong></aside>
+<div class="workspace">
+<nav id="filters">
+<label id="selectMode">Practice <select id=mode><option>Mixed practice</option><option>Grammatik 2</option><option>Satsmönster</option><option>Reading</option><option>Kanji</option><option>Vocabulary</option><option>Listening</option><option>Essay workshop</option><option>Review misses</option><option>Lesson guide</option><option>Kana</option><option>Conjugation</option><option>Particles</option><option>Dialogue</option><option>Writing</option><option>Due review</option></select></label>
+<label id="lessonLabel"><span id="scopeLabel">Lessons</span> <select id=lesson><option value=0>Focus · 6–12</option><option value=-1>All · 1–12</option></select></label>
+<label id="essayLabel" hidden>Topic<select id="essayTopic"><option value="">Both topics</option><option value="particles">Final particles</option><option value="study">Mini study</option></select></label>
+<label id="levelLabel">Help<select id="help"><option>Guided</option><option>Closed book</option></select></label>
+
+</nav>
+<nav id="kanaFilters" hidden>
+<label>Script<select id="scriptChoice"><option value="both">Both</option><option value="hira">Hiragana</option><option value="kata">Katakana</option></select></label>
+<label>Set<select id="kanaSet"><option value="all">All sets</option><option value="basic">Basic</option><option value="voiced">Voiced + P</option><option value="combo">Combinations</option><option value="similar">Lookalikes</option><option value="words">Words</option></select></label>
+<label>Exercise<select id="kanaTask"><option value="choice">Pick reading</option><option value="type">Type reading</option><option value="reverse">Sound to kana</option><option value="switch">Switch scripts</option><option value="draw">Draw</option></select></label>
+<button id="chartBtn">Kana chart</button>
+</nav>
+<article>
+<div class="cardTop"><small id="tag"></small><nav><button id="linkLesson" hidden>Lesson ↗</button><button id="shuffle">Skip ↻</button></nav></div>
+<section id="card">
+<div id="task"></div><h2 id="promptText" tabindex="-1"></h2>
+<button id="listen" hidden>▶ Listen</button>
+<nav id="choices"></nav>
+<div id=ink hidden><canvas id=pad width=320 height=320 aria-label="Draw character"></canvas><nav><button id=undo>Undo</button><button id=clearPad>Clear</button><button id=trace>Trace guide</button><button id=compare class=primary>Compare</button></nav><p id=result aria-live=polite></p></div><textarea aria-label="Your answer" autocapitalize="off" autocomplete="off" spellcheck="false" id=response rows=3 placeholder="Type here or write on paper…"></textarea>
+
+<nav id="action"><button class="primary" id="reveal">Check answer</button><button id="paper">Show answer</button></nav>
+<nav id="tools"></nav><div id="inspect" aria-live="polite"></div>
+<div id="solution" hidden>
+<div id="feedback" aria-live="polite"></div>
+<small id="modelLabel">Model answer</small>
+<p id="answer" lang="ja"></p><p id="why"></p><nav><button id="miss">Review later</button><button id="good" class="primary">Got it →</button></nav>
+</div>
+</section>
+<section id="guide" hidden></section>
+</article>
+<footer>
+<nav><strong id="score"></strong><progress id="meter" aria-label="Practice accuracy" max="100" value="0"></progress></nav>
+<nav><button id="quickMiss"></button><button id="quickDue"></button></nav>
+</footer>
+<small id="storage">75% practice target · Scores saved in this browser</small>
+</div></div>
+</section>
+<section id="review" class="area journal-hub" hidden>
+<div class="hub-cover"><div><h1>Review journal</h1><p>Return to earlier mistakes and check what you can recall.</p></div></div>
+<div class="hub-cards">
+<article><h2>Recall record</h2><p>Track recall across sessions, inspect your stamps and return to pinned lessons.</p><button id="progressBtn" class="primary">Open recall record</button></article>
+<article><h2>Missed questions</h2><p>Retry words and forms you marked for another attempt.</p><button data-open="quickMiss">Retry misses</button></article>
+<article><h2>Due review</h2><p>Bring back items whose next review is due.</p><button data-open="quickDue">Review due items</button></article>
+
+</div></section>
+<section id="exam" class="area journal-hub" hidden>
+<div class="hub-cover"><div><h1>Exam notebook</h1><p>Practise the JAPC11 paper format with a pen, paper and a timer.</p></div></div>
+<div class="hub-cards exam-cards"><article><h2>Paper mock</h2><p>Choose the 90-minute mock or a 15-minute rehearsal. Mark each section separately.</p><button id="mockBtn" class="primary">Open paper mock</button></article>
+<article><h2>Full mock timing</h2><ol class="timing"><li>Grammatik 2 <strong>45 min</strong></li><li>Satsmönster <strong>25 min</strong></li><li>Reading and writing <strong>20 min</strong></li></ol><small>75% practice target</small></article>
+<article><h2>Essay workshop</h2><p>Practise the sentence-final particle essay and the mini sociolinguistic study.</p><button id="journalEssay">Practise essay outlines</button></article>
+</div></section>
+<section id="games" class="area" hidden>
+  <div class="banner gameBanner gallery-head">
+    <div class="scene" aria-hidden="true"><div class="sun"></div><div class="peak"></div><div class="snow"></div><div class="hill"></div></div>
+    <small>JAPC11　 /　 GENKI I</small>
+    <h1>Study games</h1>
+    <p>Pick a journey, race the clock or practise with a pen.</p>
+  </div>
+  <article class="trail-feature">
+    <div class="trail-feature-art" aria-hidden="true"><img src="lantern/fox.svg" alt="" width="180" height="180"><img src="lantern/moth.svg" alt="" width="136" height="136"></div>
+    <div class="trail-feature-copy"><small id="trailLabel">Deck-building roguelike</small><h2>Lantern Trail</h2>
+    <p>Guide a fox to the river gate. Answer Japanese questions, draw cards and choose a path through the spirit woods.</p>
+    <button id="trailPlay" aria-haspopup="dialog">Play Lantern Trail</button></div>
+  </article>
+  <div class="gameList">
+    <article>
+      <div class="art ascent" aria-hidden="true"><div class="flag"></div></div>
+      <div class="gameText">
+        <small>Roguelite　·　17 questions</small>
+        <h2>Study Quest</h2>
+        <p>Choose your route up Mount Fuji. Collect rewards, protect your hearts and unlock supplies for the next climb.</p>
+        <button id="questBtn" class="primary">Play Study Quest</button>
+      </div>
+    </article>
+    <article>
+      <div class="art race" aria-hidden="true"><div class="dial"></div></div>
+      <div class="gameText">
+        <small>Timed　·　30 to 120 seconds</small>
+        <h2>Speedrun</h2>
+        <p>Choose a topic and beat your best score. Review missed answers with explanations when the timer ends.</p>
+        <button data-open="speedBtn" class="primary">Play Speedrun</button>
+      </div>
+    </article>
+    <article>
+      <div class="art writing" aria-hidden="true"><span>日</span><span>本</span></div>
+      <div class="gameText">
+        <small>Handwriting　·　Untimed</small>
+        <h2>Write words</h2>
+        <p>Draw hiragana, katakana or kanji one character at a time. Compare your shapes, then retry individual boxes.</p>
+        <button data-open="writeBtn" class="primary">Write a word</button>
+      </div>
+    </article>
+  </div>
+</section>
+</main>
+<dialog id="library"><nav class="dialogHead"><strong>Genki I · Books</strong><button data-close>Close</button></nav>
+<div id=reader>
+<nav><select id=book aria-label=Book><option value=392>Textbook</option><option value=158>Workbook</option></select><select id=part aria-label=Section><option>Conversation & grammar</option><option>Reading & writing</option><option>Whole book</option></select><select id=unit aria-label=Lesson></select></nav>
+<nav><button id=prev aria-label="Previous page">←</button><input id=pageNo type=number min=1 aria-label="PDF page"><span id=total></span><button id=forward aria-label="Next page">→</button><button id=randomPage>Random page</button><button id=drill>Practise lesson</button></nav>
+<p id=coach></p><a id=zoom target=_blank>Open full size ↗</a>　<a href="https://genki3.japantimes.co.jp/en/student/" target=_blank>Genki resources ↗</a>
+<img id=sheet alt="Selected Genki page">
+</div></dialog>
+<dialog id="kanaReference"><nav class="dialogHead"><strong>Kana chart</strong><button data-close>Close</button></nav><div id="chart"></div></dialog>
+<dialog id="dashboard"><nav class="dialogHead"><strong>Practice progress</strong><button data-close>Close</button></nav>
+<div id="courseReport"></div>
+<p>Choose a drill below to practise it. Drill scores include checked answers and your own ratings. Missed drill questions return in 5 minutes. Correct reviews return after 1 hour, then 1, 3, 7 and 14 days.</p>
+<div id="breakdown"></div></dialog>
+<dialog id="atlas" aria-labelledby="atlasTitle">
+  <nav class="dialogHead"><strong id="atlasTitle">Chapter atlas</strong><button data-close>Close</button></nav>
+  <div class="atlas-inner"><div class="atlas-summary"><div><p id="atlasStatus"></p><p>Collect a stamp by completing a chapter and its challenge.</p></div><svg class="ui-icon" aria-hidden="true" focusable="false"><use href="#j-stamp"></use></svg></div>
+  <label for="atlasSearch">Find a chapter or section</label><input id="atlasSearch" type="search" autocomplete="off" placeholder="Search, e.g. て-form or particles">
+  <details class="kanji-index"><summary>Genki I kanji by lesson</summary><p>Numbered entries from the Reading and Writing pages. Lessons 1 and 2 cover kana. The list includes the repetition mark 々.</p><div id="kanjiTable"></div></details>
+  <div id="atlasList"></div></div>
+</dialog>
+<dialog id="quickReview" aria-label="Quick review"></dialog>
+<dialog id="lantern" aria-label="Lantern Trail"></dialog>
+<dialog id="mock"></dialog>
+<dialog id="handwriting" aria-label="Write words"></dialog>
+<dialog id="speedrun" aria-label="Speedrun"></dialog>
+<dialog id="quest" aria-label="Study Quest"></dialog>
+<script src="syllabus.js"></script><script src="grammar.js"></script><script src="kana.js"></script><script src="passages.js"></script>
+<script src="app.js"></script><script src="mock.js"></script>
+<script src="challenges.js"></script>
+<script src="handwriting.js"></script>
+<script src="speedrun.js"></script>
+<script src="quest.js"></script>
+<script src="lessons-1-5.js"></script>
+<script src="lessons-6-12.js"></script>
+<script src="lessons-exam.js"></script>
+<script src="recap.js"></script>
+<script src="course.js"></script>
+<script src="review.js"></script>
+<script src="trail-engine.js"></script>
+<script src="trail.js"></script>
+<script src="field-tools.js"></script>
+<script src="language-rooms.js"></script>
+<script src="recall.js"></script>
+<script src="nav.js"></script>
+</body></html>

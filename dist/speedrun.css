@@ -1,0 +1,155 @@
+#speedrun {
+  width: min(94vw, 630px);
+  max-height: 92dvh;
+  padding: 0;
+  overscroll-behavior: contain;
+  box-shadow: 0 16px 70px #092f293b;
+  --sr-gap: clamp(16px, 4vw, 28px);
+}
+#speedrun .sr-head {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: #e6f1e8;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px var(--sr-gap);
+  border-bottom: 1px solid var(--line);
+}
+#speedrun .sr-head strong {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font: bold 23px Georgia, serif;
+  letter-spacing: -.5px;
+}
+#speedrun .sr-head strong::before {
+  content: "";
+  width: 18px;
+  height: 18px;
+  background: var(--warm);
+  border-radius: 50%;
+  box-shadow: -4px 0 #e6f1e8, -8px 0 #f7a58d;
+  margin-left: 6px;
+}
+#speedrun .sr-exit {
+  padding: 7px 12px;
+  font-size: 14px;
+  background: #ffffffca;
+}
+#speedrun .sr-body {padding: var(--sr-gap)}
+#speedrun h2 {margin: 0 0 10px; outline: none; line-height: 1.35}
+#speedrun p {margin: 8px 0 18px; color: var(--grey)}
+#speedrun .sr-topic {margin: 5px 0 15px}
+#speedrun fieldset {margin: 0; padding: 0; border: 0; min-width: 0}
+#speedrun legend {padding: 0 0 5px; font-size: 14px; font-weight: 550; color: var(--grey)}
+#speedrun .sr-times, #speedrun .sr-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  text-align: center;
+  gap: 8px;
+}
+#speedrun .sr-times label {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  border: 1px solid var(--line);
+  padding: 10px 0;
+  border-radius: 12px;
+  min-height: 46px;
+  cursor: pointer;
+}
+#speedrun .sr-times input {
+  accent-color: var(--jade);
+  min-height: 0;
+  width: 16px;
+  height: 16px;
+  padding: 0;
+  margin: 0;
+}
+#speedrun .sr-times label:has(:checked) {
+  border-color: var(--jade);
+  color: var(--jade);
+  background: #e8f4ec;
+}
+#speedrun .sr-record {margin: 20px 0 10px; font-size: 15px}
+#speedrun .sr-start {width: 100%; margin-bottom: 10px; min-height: 50px}
+#speedrun .sr-stats {
+  padding-block: 12px;
+  background: var(--paper);
+  border-radius: 12px;
+  gap: 0;
+  font-variant-numeric: tabular-nums;
+}
+#speedrun .sr-stats div + div {border-left: 1px solid var(--line)}
+#speedrun .sr-stats small {font-size: 13px}
+#speedrun .sr-stats b {display: block; font-size: clamp(19px, 4vw, 26px); line-height: 1.3}
+#speedrun .sr-track {height: 5px; margin-top: 6px; background: #e9eee9; border-radius: 9px; overflow: hidden}
+#speedrun .sr-track div {height: 100%; transform-origin: left; background: var(--jade)}
+#speedrun .sr-urgent, #speedrun .sr-error {color: #a63e26}
+#speedrun .sr-body:has(.sr-urgent) .sr-track div {background: var(--warm)}
+#speedrun .sr-question {
+  min-height: clamp(116px, 23dvh, 185px);
+  display: grid;
+  align-content: center;
+  gap: 9px;
+  padding: 16px 0;
+  text-align: center;
+}
+#speedrun .sr-question h2 {margin: 0; font-size: clamp(19px, 3vw, 25px); line-height: 1.48}
+#speedrun .sr-question h2.sr-glyph {font-size: clamp(36px, 8vw, 56px); line-height: 1.1}
+#speedrun .sr-options {display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px}
+#speedrun .sr-options button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 62px;
+  padding: 10px;
+  font-size: 18px;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+#speedrun kbd {
+  font: 600 13px system-ui, sans-serif;
+  color: var(--grey);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: #ffffffab;
+  padding: 3px 6px;
+}
+#speedrun .sr-options button:disabled {opacity: 1}
+#speedrun .sr-right {background: #def1e4; border-color: #20734f; color: #0a5637}
+#speedrun .sr-wrong {background: #ffede6; border-color: #cb6047; color: #92311e}
+#speedrun .sr-feedback {font-weight: 650; text-align: center; margin-top: 12px; min-height: 1.6em}
+#speedrun .sr-review:not(:empty) {margin-top: 24px}
+#speedrun .sr-review summary {white-space: pre-line}
+#speedrun .sr-review small {display: block; margin-top: 10px}
+#speedrun .sr-review p:first-of-type {border-radius: 10px; padding: 12px; background: #eff6ee; color: var(--ink)}
+@media (max-width: 480px), (max-height: 590px) {
+  #speedrun .sr-head {padding-block: 6px}
+  #speedrun .sr-options {gap: 8px}
+  #speedrun .sr-options button {font-size: 16px; min-height: 52px; padding: 8px 6px}
+  #speedrun .sr-stats {padding-block: 7px}
+  #speedrun .sr-stats small {font-size: 12px}
+  #speedrun .sr-feedback {margin-top: 6px}
+  #speedrun .sr-body {padding: 14px}
+}
+@media (max-width: 470px) {
+  #speedrun .sr-options.sr-long {grid-template-columns: 1fr}
+  #speedrun .sr-options.sr-long button {min-height: 45px}
+}
+@media (pointer: coarse), (max-width: 380px) {
+  #speedrun kbd {display: none}
+}
+@media (max-height: 500px) and (min-width: 580px) {
+  #speedrun .sr-question {min-height: 0; padding-block: 8px}
+  #speedrun .sr-options button {min-height: 44px}
+  #speedrun .sr-head {position: static}
+}
+@media (prefers-reduced-motion: no-preference) {
+  #speedrun .sr-track div {transition: transform .1s linear}
+}
